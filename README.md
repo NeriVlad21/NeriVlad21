@@ -6,7 +6,6 @@
   <h3><a href="https://vladneri.mereziko.workers.dev/">Explore my portfolio website</a></h3>
   <p><a href="https://www.linkedin.com/in/nerivlad21/">LinkedIn</a> · <a href="mailto:mereziko@gmail.com">Email me</a> · <a href="https://github.com/ikovlad">Academic project archive</a></p>
 
-[Indeed](https://profile.indeed.com/?hl=en_PH&co=PH&from=gnav-homepage--homepage-frontend) · [JobStreet](https://ph.jobstreet.com/profile/me)
 </div>
 
 ## About me
