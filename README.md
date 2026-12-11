@@ -4,7 +4,9 @@
   <p><strong>Mikael Vladimir M. Neri</strong><br>Computer Science student · Developer · Certified Cybersecurity Professional</p>
   <p>I build software for everyday problems, from web booking systems and Android apps to AI learning tools and data pipelines.</p>
   <h3><a href="https://vladneri.mereziko.workers.dev/">Explore my portfolio website</a></h3>
-  <p><a href="https://www.linkedin.com/in/mikaelvladimir">LinkedIn</a> · <a href="mailto:mereziko@gmail.com">Email me</a> · <a href="https://github.com/ikovlad">Academic project archive</a></p>
+  <p><a href="https://www.linkedin.com/in/nerivlad21/">LinkedIn</a> · <a href="mailto:mereziko@gmail.com">Email me</a> · <a href="https://github.com/ikovlad">Academic project archive</a></p>
+
+[Indeed](https://profile.indeed.com/?hl=en_PH&co=PH&from=gnav-homepage--homepage-frontend) · [JobStreet](https://ph.jobstreet.com/profile/me)
 </div>
 
 ## About me
@@ -105,4 +107,4 @@ I'm interested in **OJT/internships, junior developer opportunities, and freelan
 
 For OJT, my requirement is approximately **500 hours starting December 2026**. Send me the role, project scope, or team needs, and we can discuss where I can contribute.
 
-**[Portfolio & contact form](https://vladneri.mereziko.workers.dev/#contact)** · **[mereziko@gmail.com](mailto:mereziko@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/mikaelvladimir)**
+**[Portfolio & contact form](https://vladneri.mereziko.workers.dev/#contact)** · **[mereziko@gmail.com](mailto:mereziko@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/nerivlad21/)**
