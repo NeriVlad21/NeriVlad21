@@ -81,7 +81,7 @@ My roles vary by project and include development, project management, UI design,
 I label, review, and perform quality checks on 2D and 3D perception datasets, including resolving edge cases across production batches. My portfolio records **90% data annotation accuracy**.
 
 **Social Media Manager & Video Editor — Creator Pages and YouTube · Remote · July 2023–present**<br>
-I work on publishing, retention pacing, and short-form edits for creator content, including a Facebook page with **1.3M+ followers** and **[TenthTide Vibes](https://www.youtube.com/@TenthTide)**. Selected edits are available in my [portfolio's experience section](https://vladneri.mereziko.workers.dev/#experience).
+I edit **Facebook videos and ads**, manage publishing and retention pacing, and create YouTube edits for **[TenthTide Vibes](https://www.youtube.com/@TenthTide)** (2.5K subscribers). Selected edits are available in my [portfolio's experience section](https://vladneri.mereziko.workers.dev/#experience).
 
 ## Education and certifications
 
